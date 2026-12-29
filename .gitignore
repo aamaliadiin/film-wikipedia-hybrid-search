@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+**/.streamlit/secrets.toml
+
+# Versi lama yang tidak ikut ke GitHub
+/app.py
+/cadangan_streamlit/
+/.streamlit/
+/server.py
+/web/
+/tools/
+/docs/prototipe_*.png

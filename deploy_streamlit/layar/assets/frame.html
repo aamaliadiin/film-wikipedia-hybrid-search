@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+%%CSS%%
+</style>
+</head>
+<body class="mode-%%MODE%%">
+<div id="wall"><div id="grid"></div></div>
+<div id="tip" hidden></div>
+<section id="info"><div id="legend"></div></section>
+<button id="reopen" type="button" hidden>Buka hasil pencarian</button>
+<section id="stage" hidden>
+  <div class="st-top">
+    <div class="st-q"><div id="qline"></div><div id="stat"></div></div>
+    <div class="st-ctl">
+      <div class="tabs" id="mtabs"></div>
+      <span class="seg" id="topn"><button type="button" data-n="5">Top-5</button><button type="button" data-n="10">Top-10</button></span>
+      <button id="close" type="button" aria-label="Tutup hasil">Tutup</button>
+    </div>
+  </div>
+  <div id="flow"></div>
+  <div id="detail"></div>
+</section>
+<aside id="card" hidden></aside>
+<section class="view" id="view-compare" hidden></section>
+<section class="view" id="view-eval" hidden></section>
+<section class="view" id="view-how" hidden></section>
+<script>window.__DATA__ = %%DATA%%;</script>
+<script>
+%%JS%%
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+intfloat/multilingual-e5-base|1243|150|12

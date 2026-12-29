@@ -1,0 +1,21 @@
+query_id,query,set,kriteria_relevansi,jumlah_relevan,relevant_doc_ids
+Q01,film horor Indonesia,A,(metadata Tugas 2) genre memuat horor dan negara Indonesia,9,D52;D96;D97;D162;D169;D229;D237;D244;D245
+Q02,film animasi Jepang,A,(metadata Tugas 2) genre animasi atau anime dan negara Jepang,19,D28;D29;D59;D61;D94;D109;D111;D112;D114;D116;D117;D159;D179;D180;D181;D183;D187;D259;D262
+Q03,film aksi Hong Kong,A,(metadata Tugas 2) genre aksi dan negara Hong Kong,9,D43;D84;D143;D144;D147;D218;D291;D292;D294
+Q04,film perang,A,(metadata Tugas 2) genre memuat perang,9,D64;D102;D138;D166;D168;D238;D241;D242;D261
+Q05,film komedi romantis,A,(metadata Tugas 2) genre memuat komedi dan romantis,10,D34;D70;D124;D125;D134;D139;D227;D270;D289;D290
+Q06,Marvel Studios,A,(metadata Tugas 2) perusahaan produksi memuat Marvel,4,D1;D47;D161;D236
+Q07,film tahun 2019,A,(metadata Tugas 2) tahun rilis 2019,12,D1;D52;D92;D110;D127;D136;D152;D191;D226;D238;D247;D287
+Q08,Hanung Bramantyo,A,(metadata Tugas 2) sutradara memuat Hanung Bramantyo,2,D3;D10
+Q09,film mata-mata,A,(metadata Tugas 2) genre memuat mata-mata,6,D68;D76;D122;D131;D133;D135
+Q10,film Thailand,A,(metadata Tugas 2) negara memuat Thailand,12,D88;D89;D90;D140;D148;D149;D150;D151;D224;D225;D299;D300
+M01,tokoh bertopeng dengan kekuatan luar biasa,B,(penilaian manual) film pahlawan super atau adiwira,6,D1;D47;D69;D144;D161;D236
+M02,bertahan hidup setelah wabah dan kiamat,B,"(penilaian manual) dunia pasca-apokaliptik, wabah zombi atau infeksi",7,D93;D156;D157;D165;D178;D230;D231
+M03,kisah hidup tokoh nyata yang difilmkan,B,(penilaian manual) film biografi atau berdasarkan kehidupan tokoh nyata,13,D27;D102;D118;D119;D133;D195;D207;D238;D247;D249;D265;D273;D279
+M04,atlet dan pertandingan olahraga,B,(penilaian manual) tema utama olahraga atau kompetisi atlet,6,D19;D31;D118;D189;D216;D249
+M05,agen rahasia dan spionase,B,(penilaian manual) tokoh agen rahasia atau intelijen menjadi inti cerita,10,D20;D35;D68;D75;D76;D122;D131;D133;D135;D218
+M06,kelompok mafia dan kejahatan terorganisir,B,"(penilaian manual) cerita berpusat pada geng, mafia, atau sindikat kriminal",7,D30;D68;D84;D122;D128;D147;D223
+M07,pertempuran tentara dalam perang,B,(penilaian manual) latar peperangan atau konflik bersenjata,10,D64;D102;D138;D166;D167;D168;D238;D241;D242;D261
+M08,perayaan Natal,B,(penilaian manual) cerita bertema atau berlatar perayaan Natal,2,D16;D134
+M09,konflik Israel dan Palestina,B,(penilaian manual) film membahas konflik Israel-Palestina atau perang Gaza,4,D38;D175;D275;D277
+M10,film kartun untuk ditonton anak-anak,B,(penilaian manual) animasi keluarga atau anak,23,D29;D54;D72;D73;D105;D112;D116;D117;D127;D142;D158;D174;D180;D181;D187;D213;D215;D246;D250;D253;D260;D282;D287

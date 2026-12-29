@@ -1,0 +1,101 @@
+query_id,set,query,metode,P@5,P@10,R@5,R@10,RR,AP@10
+Q01,A,film horor Indonesia,Semantic lead (potongan pertama),0.6,0.5,0.3333333333333333,0.5555555555555556,1.0,0.4585537918871252
+Q01,A,film horor Indonesia,Semantic MaxP (semua potongan),0.6,0.5,0.3333333333333333,0.5555555555555556,1.0,0.4585537918871252
+Q01,A,film horor Indonesia,RRF k=10,0.8,0.6,0.4444444444444444,0.6666666666666666,1.0,0.61005291005291
+Q01,A,film horor Indonesia,RRF k=60,1.0,0.6,0.5555555555555556,0.6666666666666666,1.0,0.6666666666666666
+Q01,A,film horor Indonesia,RRF k=100,1.0,0.6,0.5555555555555556,0.6666666666666666,1.0,0.6666666666666666
+Q02,A,film animasi Jepang,Semantic lead (potongan pertama),1.0,0.9,0.2631578947368421,0.47368421052631576,1.0,0.866388888888889
+Q02,A,film animasi Jepang,Semantic MaxP (semua potongan),1.0,0.9,0.2631578947368421,0.47368421052631576,1.0,0.8788888888888889
+Q02,A,film animasi Jepang,RRF k=10,1.0,0.9,0.2631578947368421,0.47368421052631576,1.0,0.9
+Q02,A,film animasi Jepang,RRF k=60,1.0,0.9,0.2631578947368421,0.47368421052631576,1.0,0.9
+Q02,A,film animasi Jepang,RRF k=100,1.0,0.9,0.2631578947368421,0.47368421052631576,1.0,0.9
+Q03,A,film aksi Hong Kong,Semantic lead (potongan pertama),0.8,0.6,0.4444444444444444,0.6666666666666666,1.0,0.5805555555555555
+Q03,A,film aksi Hong Kong,Semantic MaxP (semua potongan),0.8,0.6,0.4444444444444444,0.6666666666666666,1.0,0.5805555555555555
+Q03,A,film aksi Hong Kong,RRF k=10,0.8,0.7,0.4444444444444444,0.7777777777777778,1.0,0.6626984126984127
+Q03,A,film aksi Hong Kong,RRF k=60,0.8,0.7,0.4444444444444444,0.7777777777777778,1.0,0.6534391534391535
+Q03,A,film aksi Hong Kong,RRF k=100,0.8,0.7,0.4444444444444444,0.7777777777777778,1.0,0.6534391534391535
+Q04,A,film perang,Semantic lead (potongan pertama),0.6,0.6,0.3333333333333333,0.6666666666666666,1.0,0.5051587301587301
+Q04,A,film perang,Semantic MaxP (semua potongan),0.6,0.6,0.3333333333333333,0.6666666666666666,1.0,0.5051587301587301
+Q04,A,film perang,RRF k=10,1.0,0.7,0.5555555555555556,0.7777777777777778,1.0,0.7777777777777778
+Q04,A,film perang,RRF k=60,1.0,0.7,0.5555555555555556,0.7777777777777778,1.0,0.7777777777777778
+Q04,A,film perang,RRF k=100,1.0,0.7,0.5555555555555556,0.7777777777777778,1.0,0.7777777777777778
+Q05,A,film komedi romantis,Semantic lead (potongan pertama),0.8,0.6,0.4,0.6,1.0,0.49309523809523814
+Q05,A,film komedi romantis,Semantic MaxP (semua potongan),0.8,0.6,0.4,0.6,1.0,0.49309523809523814
+Q05,A,film komedi romantis,RRF k=10,1.0,0.7,0.5,0.7,1.0,0.7
+Q05,A,film komedi romantis,RRF k=60,1.0,0.6,0.5,0.6,1.0,0.6
+Q05,A,film komedi romantis,RRF k=100,1.0,0.6,0.5,0.6,1.0,0.6
+Q06,A,Marvel Studios,Semantic lead (potongan pertama),0.8,0.4,1.0,1.0,1.0,1.0
+Q06,A,Marvel Studios,Semantic MaxP (semua potongan),0.8,0.4,1.0,1.0,1.0,1.0
+Q06,A,Marvel Studios,RRF k=10,0.8,0.4,1.0,1.0,1.0,1.0
+Q06,A,Marvel Studios,RRF k=60,0.8,0.4,1.0,1.0,1.0,1.0
+Q06,A,Marvel Studios,RRF k=100,0.8,0.4,1.0,1.0,1.0,1.0
+Q07,A,film tahun 2019,Semantic lead (potongan pertama),0.8,0.7,0.3333333333333333,0.5833333333333334,1.0,0.6268253968253967
+Q07,A,film tahun 2019,Semantic MaxP (semua potongan),0.6,0.7,0.25,0.5833333333333334,0.5,0.4747619047619048
+Q07,A,film tahun 2019,RRF k=10,1.0,0.8,0.4166666666666667,0.6666666666666666,1.0,0.7763888888888889
+Q07,A,film tahun 2019,RRF k=60,1.0,0.9,0.4166666666666667,0.75,1.0,0.9
+Q07,A,film tahun 2019,RRF k=100,1.0,0.9,0.4166666666666667,0.75,1.0,0.9
+Q08,A,Hanung Bramantyo,Semantic lead (potongan pertama),0.4,0.2,1.0,1.0,0.5,0.45
+Q08,A,Hanung Bramantyo,Semantic MaxP (semua potongan),0.4,0.2,1.0,1.0,0.3333333333333333,0.3666666666666667
+Q08,A,Hanung Bramantyo,RRF k=10,0.4,0.2,1.0,1.0,1.0,1.0
+Q08,A,Hanung Bramantyo,RRF k=60,0.4,0.2,1.0,1.0,1.0,1.0
+Q08,A,Hanung Bramantyo,RRF k=100,0.4,0.2,1.0,1.0,1.0,1.0
+Q09,A,film mata-mata,Semantic lead (potongan pertama),0.0,0.0,0.0,0.0,0.041666666666666664,0.0
+Q09,A,film mata-mata,Semantic MaxP (semua potongan),0.0,0.0,0.0,0.0,0.03125,0.0
+Q09,A,film mata-mata,RRF k=10,0.6,0.3,0.5,0.5,1.0,0.35000000000000003
+Q09,A,film mata-mata,RRF k=60,0.2,0.2,0.16666666666666666,0.3333333333333333,0.5,0.12037037037037036
+Q09,A,film mata-mata,RRF k=100,0.2,0.2,0.16666666666666666,0.3333333333333333,0.3333333333333333,0.0925925925925926
+Q10,A,film Thailand,Semantic lead (potongan pertama),1.0,1.0,0.4166666666666667,0.8333333333333334,1.0,1.0
+Q10,A,film Thailand,Semantic MaxP (semua potongan),1.0,0.8,0.4166666666666667,0.6666666666666666,1.0,0.8
+Q10,A,film Thailand,RRF k=10,1.0,1.0,0.4166666666666667,0.8333333333333334,1.0,1.0
+Q10,A,film Thailand,RRF k=60,1.0,1.0,0.4166666666666667,0.8333333333333334,1.0,1.0
+Q10,A,film Thailand,RRF k=100,1.0,1.0,0.4166666666666667,0.8333333333333334,1.0,1.0
+M01,B,tokoh bertopeng dengan kekuatan luar biasa,Semantic lead (potongan pertama),0.4,0.3,0.3333333333333333,0.5,1.0,0.28888888888888886
+M01,B,tokoh bertopeng dengan kekuatan luar biasa,Semantic MaxP (semua potongan),0.4,0.2,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.12222222222222223
+M01,B,tokoh bertopeng dengan kekuatan luar biasa,RRF k=10,0.2,0.2,0.16666666666666666,0.3333333333333333,0.2,0.07037037037037037
+M01,B,tokoh bertopeng dengan kekuatan luar biasa,RRF k=60,0.0,0.2,0.0,0.3333333333333333,0.16666666666666666,0.06481481481481481
+M01,B,tokoh bertopeng dengan kekuatan luar biasa,RRF k=100,0.0,0.2,0.0,0.3333333333333333,0.16666666666666666,0.06944444444444443
+M02,B,bertahan hidup setelah wabah dan kiamat,Semantic lead (potongan pertama),0.2,0.1,0.14285714285714285,0.14285714285714285,0.3333333333333333,0.047619047619047616
+M02,B,bertahan hidup setelah wabah dan kiamat,Semantic MaxP (semua potongan),0.4,0.3,0.2857142857142857,0.42857142857142855,0.5,0.19047619047619047
+M02,B,bertahan hidup setelah wabah dan kiamat,RRF k=10,0.6,0.4,0.42857142857142855,0.5714285714285714,1.0,0.40544217687074824
+M02,B,bertahan hidup setelah wabah dan kiamat,RRF k=60,0.4,0.4,0.2857142857142857,0.5714285714285714,1.0,0.3488095238095238
+M02,B,bertahan hidup setelah wabah dan kiamat,RRF k=100,0.4,0.3,0.2857142857142857,0.42857142857142855,1.0,0.29166666666666663
+M03,B,kisah hidup tokoh nyata yang difilmkan,Semantic lead (potongan pertama),0.2,0.3,0.07692307692307693,0.23076923076923078,0.5,0.11190476190476191
+M03,B,kisah hidup tokoh nyata yang difilmkan,Semantic MaxP (semua potongan),0.2,0.2,0.07692307692307693,0.15384615384615385,0.5,0.06999999999999999
+M03,B,kisah hidup tokoh nyata yang difilmkan,RRF k=10,0.2,0.1,0.07692307692307693,0.07692307692307693,0.3333333333333333,0.03333333333333333
+M03,B,kisah hidup tokoh nyata yang difilmkan,RRF k=60,0.2,0.1,0.07692307692307693,0.07692307692307693,0.3333333333333333,0.03333333333333333
+M03,B,kisah hidup tokoh nyata yang difilmkan,RRF k=100,0.2,0.1,0.07692307692307693,0.07692307692307693,0.3333333333333333,0.03333333333333333
+M04,B,atlet dan pertandingan olahraga,Semantic lead (potongan pertama),0.8,0.5,0.6666666666666666,0.8333333333333334,1.0,0.7708333333333334
+M04,B,atlet dan pertandingan olahraga,Semantic MaxP (semua potongan),0.8,0.5,0.6666666666666666,0.8333333333333334,1.0,0.7708333333333334
+M04,B,atlet dan pertandingan olahraga,RRF k=10,1.0,0.6,0.8333333333333334,1.0,1.0,0.9333333333333332
+M04,B,atlet dan pertandingan olahraga,RRF k=60,1.0,0.5,0.8333333333333334,0.8333333333333334,1.0,0.8333333333333334
+M04,B,atlet dan pertandingan olahraga,RRF k=100,1.0,0.5,0.8333333333333334,0.8333333333333334,1.0,0.8333333333333334
+M05,B,agen rahasia dan spionase,Semantic lead (potongan pertama),0.4,0.5,0.2,0.5,1.0,0.3196428571428571
+M05,B,agen rahasia dan spionase,Semantic MaxP (semua potongan),0.4,0.4,0.2,0.4,0.5,0.18285714285714288
+M05,B,agen rahasia dan spionase,RRF k=10,0.6,0.5,0.3,0.5,0.5,0.2963095238095238
+M05,B,agen rahasia dan spionase,RRF k=60,0.4,0.5,0.2,0.5,0.5,0.26666666666666666
+M05,B,agen rahasia dan spionase,RRF k=100,0.4,0.5,0.2,0.5,0.5,0.27222222222222225
+M06,B,kelompok mafia dan kejahatan terorganisir,Semantic lead (potongan pertama),0.4,0.2,0.2857142857142857,0.2857142857142857,1.0,0.2857142857142857
+M06,B,kelompok mafia dan kejahatan terorganisir,Semantic MaxP (semua potongan),0.4,0.2,0.2857142857142857,0.2857142857142857,0.5,0.1285714285714286
+M06,B,kelompok mafia dan kejahatan terorganisir,RRF k=10,0.2,0.2,0.14285714285714285,0.2857142857142857,0.25,0.08333333333333333
+M06,B,kelompok mafia dan kejahatan terorganisir,RRF k=60,0.2,0.2,0.14285714285714285,0.2857142857142857,0.3333333333333333,0.07619047619047618
+M06,B,kelompok mafia dan kejahatan terorganisir,RRF k=100,0.2,0.2,0.14285714285714285,0.2857142857142857,0.3333333333333333,0.07936507936507937
+M07,B,pertempuran tentara dalam perang,Semantic lead (potongan pertama),0.8,0.5,0.4,0.5,1.0,0.4425
+M07,B,pertempuran tentara dalam perang,Semantic MaxP (semua potongan),0.8,0.4,0.4,0.4,1.0,0.38
+M07,B,pertempuran tentara dalam perang,RRF k=10,1.0,0.6,0.5,0.6,1.0,0.6
+M07,B,pertempuran tentara dalam perang,RRF k=60,1.0,0.6,0.5,0.6,1.0,0.6
+M07,B,pertempuran tentara dalam perang,RRF k=100,1.0,0.6,0.5,0.6,1.0,0.6
+M08,B,perayaan Natal,Semantic lead (potongan pertama),0.4,0.2,1.0,1.0,1.0,1.0
+M08,B,perayaan Natal,Semantic MaxP (semua potongan),0.4,0.2,1.0,1.0,1.0,1.0
+M08,B,perayaan Natal,RRF k=10,0.4,0.2,1.0,1.0,1.0,1.0
+M08,B,perayaan Natal,RRF k=60,0.4,0.2,1.0,1.0,1.0,1.0
+M08,B,perayaan Natal,RRF k=100,0.4,0.2,1.0,1.0,1.0,1.0
+M09,B,konflik Israel dan Palestina,Semantic lead (potongan pertama),0.6,0.3,0.75,0.75,1.0,0.65
+M09,B,konflik Israel dan Palestina,Semantic MaxP (semua potongan),0.4,0.3,0.5,0.75,1.0,0.46875
+M09,B,konflik Israel dan Palestina,RRF k=10,0.6,0.4,0.75,1.0,1.0,0.8928571428571428
+M09,B,konflik Israel dan Palestina,RRF k=60,0.6,0.4,0.75,1.0,1.0,0.8611111111111112
+M09,B,konflik Israel dan Palestina,RRF k=100,0.6,0.4,0.75,1.0,1.0,0.8611111111111112
+M10,B,film kartun untuk ditonton anak-anak,Semantic lead (potongan pertama),0.6,0.5,0.13043478260869565,0.21739130434782608,1.0,0.3322222222222222
+M10,B,film kartun untuk ditonton anak-anak,Semantic MaxP (semua potongan),0.8,0.5,0.17391304347826086,0.21739130434782608,1.0,0.4175
+M10,B,film kartun untuk ditonton anak-anak,RRF k=10,0.6,0.5,0.13043478260869565,0.21739130434782608,1.0,0.36476190476190473
+M10,B,film kartun untuk ditonton anak-anak,RRF k=60,0.4,0.3,0.08695652173913043,0.13043478260869565,1.0,0.2095238095238095
+M10,B,film kartun untuk ditonton anak-anak,RRF k=100,0.4,0.3,0.08695652173913043,0.13043478260869565,1.0,0.19285714285714287
