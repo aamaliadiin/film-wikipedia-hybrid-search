@@ -2,6 +2,8 @@
 
 Sistem pencarian untuk 300 artikel film Wikipedia Bahasa Indonesia yang membandingkan metode klasik (TF-IDF, VSM, BM25) dengan semantic search berbasis embedding Transformer dan hybrid search dengan Reciprocal Rank Fusion (RRF). Proyek ini melanjutkan Tugas 1 (pengumpulan data) dan Tugas 2 (mesin pencari klasik).
 
+**Dashboard:** https://layar-film-wikipedia.streamlit.app/
+
 ## Daftar isi
 
 1. [Ringkasan](#1-ringkasan)
