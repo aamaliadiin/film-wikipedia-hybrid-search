@@ -88,7 +88,7 @@ body.has-stage #grid { transform: rotateX(18deg) rotateZ(-4deg) translateY(-14vh
 
 .poster.hit2 { opacity: 1; box-shadow: 0 0 0 2px var(--ring2); }
 
-.poster.gt { outline: 2px dashed var(--ink); outline-offset: 2px; }
+.poster.gt { outline: 3px dashed #ffd23f; outline-offset: 2px; z-index: 3; }
 
 .poster.sel { transform: translateZ(60px) scale(1.55); z-index: 7; opacity: 1; box-shadow: 0 0 0 3px var(--ink), 0 16px 34px rgba(0, 0, 0, 0.5); }
 

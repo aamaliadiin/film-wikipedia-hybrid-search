@@ -171,6 +171,7 @@ function applyWall() {
     let o = 1;
     if (S.result && !list) o = 0.1 + S.result.heat[i] * 0.45;
     if (!S.result && DATA.hero && S.heroO) o = S.heroO[i];
+    if (S.gt && S.gt.has(i) && !(S.genre && d.g !== S.genre)) o = Math.max(o, 0.8);
     if (S.genre && d.g !== S.genre) o = Math.min(o, 0.1);
     el.style.setProperty("--o", o.toFixed(2));
   });
