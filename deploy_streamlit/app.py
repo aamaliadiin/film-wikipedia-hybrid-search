@@ -151,7 +151,7 @@ iframe[data-testid="stIFrame"] { position: fixed !important; inset: 0; width: 10
 html, body { background: #efe9dc; }
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], [data-testid="stMainBlockContainer"] { background: transparent !important; }
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], .block-container, div[data-testid="stVerticalBlock"], div[data-testid="stHorizontalBlock"], div[data-testid="stElementContainer"], div[data-testid="stLayoutWrapper"] { pointer-events: none; }
-div[data-testid="stForm"], div[data-testid="stSelectbox"], .stButton, .warn, .hero { pointer-events: auto; }
+div[data-testid="stForm"], div[data-testid="stTextInput"], div[data-testid="stFormSubmitButton"], div[data-testid="stSelectbox"], .stButton, .warn, .hero { pointer-events: auto; }
 .stButton > button { background: #efe9dc; }
 html, body, [data-testid="stAppViewContainer"], [data-testid="stMain"] { overscroll-behavior: none; }
 @media (min-height: 521px) { [data-testid="stMain"] { overflow-y: hidden !important; } }
